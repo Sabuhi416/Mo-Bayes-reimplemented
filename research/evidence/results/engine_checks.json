@@ -1,0 +1,14 @@
+{
+  "scale_count": 6,
+  "numeric_count_rows": 3234,
+  "diseases": 49,
+  "old_numeric_error": "'int' object has no attribute 'isdigit'",
+  "reported_value_retained_but_neutral": true,
+  "consistent_intake_weights": [
+    {
+      "f_e_91": 0.8,
+      "f_e_66": 0.8,
+      "f_e_202": 0.5
+    }
+  ]
+}

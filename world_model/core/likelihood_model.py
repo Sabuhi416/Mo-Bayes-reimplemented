@@ -91,6 +91,10 @@ class DirichletLikelihoodModel(LikelihoodModel):
             idx = np.searchsorted(schema.values, float(value))
             value = f"bin_{idx}"
 
+        if schema.ftype in ("binary", "categorical") and isinstance(value, (int, np.integer)):
+            # Also accept integer inputs from programmatic callers.
+            value = str(value) if str(value) in schema.values else value
+
         if feature_id in self.expected_likelihood and value in self.expected_likelihood[feature_id]:
             probs = self.expected_likelihood[feature_id][value].copy()
         else:

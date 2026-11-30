@@ -1,0 +1,101 @@
+simulator,patient,logged_top1,replay_top1,abs_conf_error
+patientsim,ddx_080165,Ebola,Ebola,0.0
+patientsim,ddx_129422,Myocarditis,Myocarditis,0.03567836090068699
+patientsim,ddx_026860,Pulmonary embolism,Pulmonary embolism,0.003195008404840105
+patientsim,ddx_104674,Acute pulmonary edema,Acute pulmonary edema,0.0
+patientsim,ddx_063255,Anaphylaxis,Anaphylaxis,3.2585872633550395e-06
+patientsim,ddx_100376,Sarcoidosis,Sarcoidosis,0.0
+patientsim,ddx_123068,Bronchospasm / acute asthma exacerbation,Bronchospasm / acute asthma exacerbation,0.0
+patientsim,ddx_017173,Acute otitis media,Acute otitis media,0.006559026576952509
+patientsim,ddx_037049,Pericarditis,Pericarditis,0.0
+patientsim,ddx_042613,Cluster headache,Cluster headache,7.297438209263873e-10
+patientsim,ddx_088707,Localized edema,Localized edema,5.958006735307109e-06
+patientsim,ddx_055134,Pulmonary neoplasm,Pulmonary neoplasm,0.0
+patientsim,ddx_074549,Spontaneous pneumothorax,Spontaneous pneumothorax,0.12071520262208135
+patientsim,ddx_016640,URTI,URTI,0.0
+patientsim,ddx_060323,Acute dystonic reactions,Acute dystonic reactions,4.095142647209116e-08
+patientsim,ddx_084460,Boerhaave,Boerhaave,0.00030218905160972476
+patientsim,ddx_121959,URTI,URTI,0.00046577734486530353
+patientsim,ddx_082251,Viral pharyngitis,Viral pharyngitis,7.852488337567465e-06
+patientsim,ddx_011962,Epiglottitis,Epiglottitis,0.000904899776753898
+patientsim,ddx_106883,Bronchitis,Bronchitis,0.0
+patientsim,ddx_129114,Croup,Croup,0.0
+patientsim,ddx_096192,Myasthenia gravis,Myasthenia gravis,0.007870341045888907
+patientsim,ddx_058038,HIV (initial infection),HIV (initial infection),6.008973805204931e-07
+patientsim,ddx_044961,Viral pharyngitis,Viral pharyngitis,4.8568658428393974e-08
+patientsim,ddx_035055,Acute pulmonary edema,Acute pulmonary edema,0.0070896447161629406
+patientsim,ddx_022909,Guillain-Barré syndrome,Guillain-Barré syndrome,0.0
+patientsim,ddx_013039,Unstable angina,Unstable angina,0.0
+patientsim,ddx_103015,Unstable angina,Unstable angina,3.262988035324099e-08
+patientsim,ddx_103267,Inguinal hernia,Inguinal hernia,0.00039283064694706216
+patientsim,ddx_040593,Atrial fibrillation,Atrial fibrillation,0.0
+patientsim,ddx_112889,Anaphylaxis,Anaphylaxis,1.8180954119983994e-07
+patientsim,ddx_093923,Chagas,Chagas,0.0007416752907830615
+patientsim,ddx_031293,PSVT,PSVT,0.0
+patientsim,ddx_098112,Spontaneous rib fracture,Spontaneous rib fracture,0.0
+patientsim,ddx_022407,Unstable angina,Unstable angina,3.9810553220664957e-07
+patientsim,ddx_087733,Acute laryngitis,Acute laryngitis,2.0841500701918036e-06
+patientsim,ddx_037104,Tuberculosis,Tuberculosis,0.0022226341353682177
+patientsim,ddx_078132,Chronic rhinosinusitis,Chronic rhinosinusitis,1.2421064444767538e-06
+patientsim,ddx_058115,Pneumonia,Pneumonia,0.0
+patientsim,ddx_018874,Pancreatic neoplasm,Pancreatic neoplasm,0.0022869567349170783
+patientsim,ddx_001873,Allergic sinusitis,Allergic sinusitis,0.0
+patientsim,ddx_055501,Influenza,Influenza,0.0037588074087257506
+patientsim,ddx_102629,GERD,GERD,0.0032204560347545153
+patientsim,ddx_025275,Acute COPD exacerbation / infection,Acute COPD exacerbation / infection,3.783942492563419e-06
+patientsim,ddx_066160,Chronic rhinosinusitis,Chronic rhinosinusitis,2.215848740050319e-07
+patientsim,ddx_131016,Bronchospasm / acute asthma exacerbation,Bronchospasm / acute asthma exacerbation,0.0
+patientsim,ddx_111715,Panic attack,Panic attack,4.6831187799689644e-05
+patientsim,ddx_088927,Anemia,Anemia,1.1525962838487835e-05
+patientsim,ddx_089828,Anemia,Anemia,0.0013916831485790704
+patientsim,ddx_124726,SLE,SLE,1.0790961032403068e-05
+htsim,htsim_0002,Acute COPD exacerbation / infection,Acute COPD exacerbation / infection,4.064783380997028e-06
+htsim,htsim_0037,Acute dystonic reactions,Acute dystonic reactions,0.0
+htsim,htsim_0073,Acute laryngitis,Acute laryngitis,0.0
+htsim,htsim_0109,Epiglottitis,Epiglottitis,0.00021732793408282824
+htsim,htsim_0145,Acute pulmonary edema,Acute pulmonary edema,0.0
+htsim,htsim_0181,Chronic rhinosinusitis,Chronic rhinosinusitis,0.0
+htsim,htsim_0217,Allergic sinusitis,Allergic sinusitis,0.0
+htsim,htsim_0253,Anaphylaxis,Anaphylaxis,1.1909906998286424e-05
+htsim,htsim_0289,Sarcoidosis,Sarcoidosis,0.0
+htsim,htsim_0325,Atrial fibrillation,Atrial fibrillation,0.0
+htsim,htsim_0361,Boerhaave,Boerhaave,9.30059718906584e-07
+htsim,htsim_0397,Bronchiectasis,Bronchiectasis,0.0038318202180621652
+htsim,htsim_0433,Bronchiolitis,Bronchiolitis,0.0
+htsim,htsim_0469,Bronchitis,Bronchitis,0.0003395945935263933
+htsim,htsim_0505,Bronchospasm / acute asthma exacerbation,Bronchospasm / acute asthma exacerbation,0.0
+htsim,htsim_0541,Chagas,Chagas,0.00019479135185207497
+htsim,htsim_0577,Chronic rhinosinusitis,Chronic rhinosinusitis,0.07023118774729997
+htsim,htsim_0613,Cluster headache,Cluster headache,1.2742730813530834e-05
+htsim,htsim_0649,Croup,Croup,0.021761147554779647
+htsim,htsim_0685,Ebola,Ebola,0.0
+htsim,htsim_0721,Epiglottitis,Epiglottitis,0.0
+htsim,htsim_0757,GERD,GERD,4.04977034462739e-06
+htsim,htsim_0793,Guillain-Barré syndrome,Guillain-Barré syndrome,0.0
+htsim,htsim_0829,HIV (initial infection),HIV (initial infection),0.0
+htsim,htsim_0865,Acute otitis media,Acute otitis media,0.0
+htsim,htsim_0901,Inguinal hernia,Inguinal hernia,0.002560421197426721
+htsim,htsim_0937,Larygospasm,Larygospasm,0.0
+htsim,htsim_0973,Localized edema,Localized edema,7.541841928748738e-09
+htsim,htsim_1009,Sarcoidosis,Sarcoidosis,0.0
+htsim,htsim_1045,Myocarditis,Myocarditis,2.220446049250313e-16
+htsim,htsim_1081,PSVT,PSVT,0.0656539401136692
+htsim,htsim_1117,Pancreatic neoplasm,Pancreatic neoplasm,0.0
+htsim,htsim_1153,Panic attack,Panic attack,0.0
+htsim,htsim_1189,Pericarditis,Pericarditis,2.385935171655973e-07
+htsim,htsim_1225,Pneumonia,Pneumonia,3.177677626586828e-07
+htsim,htsim_1261,Influenza,Influenza,0.0
+htsim,htsim_1297,Pulmonary embolism,Pulmonary embolism,0.0
+htsim,htsim_1333,Pulmonary neoplasm,Pulmonary neoplasm,0.0
+htsim,htsim_1369,SLE,SLE,0.0
+htsim,htsim_1405,Localized edema,Localized edema,0.0219783324000625
+htsim,htsim_1441,Scombroid food poisoning,Anaphylaxis,0.009233612068166197
+htsim,htsim_1477,Spontaneous pneumothorax,Spontaneous pneumothorax,1.2368393668138467e-05
+htsim,htsim_1513,Spontaneous rib fracture,Spontaneous rib fracture,0.00029884609857044886
+htsim,htsim_1549,Unstable angina,Unstable angina,1.7857396117371138e-08
+htsim,htsim_1585,Tuberculosis,Tuberculosis,0.0
+htsim,htsim_1621,URTI,URTI,5.551115123125783e-17
+htsim,htsim_1657,Influenza,Influenza,0.0
+htsim,htsim_1693,Viral pharyngitis,Viral pharyngitis,7.647867295457189e-06
+htsim,htsim_1729,Whooping cough,Whooping cough,0.0
+htsim,htsim_0003,Acute COPD exacerbation / infection,Acute COPD exacerbation / infection,0.0

@@ -153,6 +153,9 @@ def load_world_model_from_schema(
         fid = row["feature_id"]
         ftype = row["type"]
         values = parse_values(row.get("values", "[]"))
+        # Parser outputs and categorical count keys share a text representation.
+        if ftype in ("binary", "categorical"):
+            values = [str(value) for value in values]
         schema[fid] = FeatureSchema(
             feature_id=fid,
             ftype=ftype,
@@ -180,7 +183,7 @@ def load_world_model_from_schema(
             base_prior = np.ones(num_diseases) / num_diseases
 
     # 4. Load Likelihoods (Dirichlet Counts)
-    df_counts = pd.read_csv(os.path.join(data_dir, "likelihood_counts.csv"))
+    df_counts = pd.read_csv(os.path.join(data_dir, "likelihood_counts.csv"), dtype={"value": str})
 
     alpha_table = {}
     for fid, fschema in schema.items():
